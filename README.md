@@ -1,6 +1,29 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# ATS Resume Checker 🚀
 
-## Getting Started
+A beautiful, efficient, and free ATS (Applicant Tracking System) resume checker built with Next.js, Shadcn UI, and Tailwind CSS.
+
+## Features ✨
+
+- **PDF Resume Upload** - Upload your resume in PDF format for automatic text extraction
+- **Real-time ATS Analysis** - Instantly analyze your resume against job descriptions
+- **Keyword Matching** - See which keywords from the JD are present or missing in your resume
+- **ATS Score** - Get a percentage score showing how well your resume matches the job
+- **Actionable Suggestions** - Receive personalized recommendations to improve your resume
+- **Format Analysis** - Check for ATS-compatible formatting issues
+- **Beautiful UI** - Clean, minimal, and elegant design using Shadcn UI components
+- **Dark Mode** - Full dark mode support
+- **Responsive** - Works perfectly on all devices
+
+## Tech Stack 🛠️
+
+- **Framework**: [Next.js 16](https://nextjs.org/) with App Router
+- **Language**: TypeScript
+- **Styling**: Tailwind CSS v4
+- **UI Components**: [Shadcn UI](https://ui.shadcn.com/)
+- **Icons**: [Lucide React](https://lucide.dev/)
+- **PDF Parsing**: pdf-parse
+
+## Getting Started 🏃‍♂️
 
 First, run the development server:
 
@@ -10,27 +33,58 @@ npm run dev
 yarn dev
 # or
 pnpm dev
-# or
-bun dev
 ```
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## How It Works 🔍
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+1. **Upload Your Resume** - Upload your resume in PDF format (max 5MB)
+2. **Add Job Description** - Paste the job description you're applying for
+3. **Click "Check ATS Score"** - The algorithm analyzes keyword matches and formatting
+4. **Review Results** - Get your ATS score, matched/missing keywords, suggestions, and format analysis
 
-## Learn More
+## Project Structure 📁
 
-To learn more about Next.js, take a look at the following resources:
+```
+ats/
+├── app/
+│   ├── api/
+│   │   └── parse-pdf/      # PDF parsing API endpoint
+│   │       └── route.ts
+│   ├── layout.tsx          # Root layout with metadata
+│   ├── page.tsx            # Home page
+│   └── globals.css         # Global styles
+├── components/
+│   ├── ats-checker.tsx     # Main ATS checker component
+│   └── ui/                 # Shadcn UI components
+├── lib/
+│   └── utils.ts            # Utility functions
+└── public/                 # Static assets
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Key Features 📚
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+### ATS Score Calculation
+- Compares resume keywords with job description keywords
+- Calculates match percentage
+- Categorizes score: Excellent (80+), Good (60-79), Needs Work (<60)
+
+### Keyword Analysis
+- **Matched Keywords**: Shows keywords from the JD that appear in your resume
+- **Missing Keywords**: Highlights important keywords you should consider adding
+
+### Suggestions
+- Personalized recommendations based on your resume and the job description
+- Tips for improving keyword density
+- Formatting and length suggestions
 
 ## Deploy on Vercel
 
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Check out the [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+
+---
+
+Made with ❤️ using Next.js, Shadcn UI, and Tailwind CSS
