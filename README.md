@@ -2,6 +2,9 @@
 
 A beautiful, efficient, and free ATS (Applicant Tracking System) resume checker built with Next.js, Shadcn UI, and Tailwind CSS.
 
+<img width="1054" height="852" alt="image" src="https://github.com/user-attachments/assets/562c237e-2c3c-40ae-ab9c-63ed6316faa4" />
+
+
 ## Features ✨
 
 - **PDF Resume Upload** - Upload your resume in PDF format for automatic text extraction
